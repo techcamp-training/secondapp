@@ -14,7 +14,7 @@ app.use("/public", express.static("public"))
 const routers = require("./routes")
 app.use(routers)
 
-// localhost:5000で起動
+// localhost:3000で起動
 app.listen(3000, () => {
     console.log("Listening on localhost port 3000")
 })
